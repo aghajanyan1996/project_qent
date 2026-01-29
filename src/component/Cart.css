@@ -1,0 +1,150 @@
+.cart {
+    position: fixed;
+    bottom: 0%;
+    z-index: 9999999 !important;
+    width: 100%;
+    height: 89.5vh;
+    backdrop-filter: blur(75px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    perspective: 1000px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.cart > button {
+    background: transparent;
+    border: none;
+}
+
+.cart > button > svg {
+    color: #000;
+    filter: drop-shadow(0 0 3px tan) drop-shadow(0 0 3px tan) drop-shadow(0 0 3px tan);
+    font-size: 225px;
+    cursor: pointer;
+}
+
+.cartDetal {
+    width: 700px;
+    height: 375px;
+    border-radius: 25px;
+    position: relative;
+    animation: anim 15s linear infinite;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.cartDetal > .front,
+.cartDetal > .back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+.cartDetal > .front {
+    background: url("../upDown/cardFront.png");
+    background-size: 165% 260%;
+    background-position: 50% 10%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    opacity: 1;
+    padding: 150px 0px 0px 75px;
+    color: tan;
+    font-size: 30px;
+    transform: translate(-50%, -50%) translateZ(0px) rotateY(-180deg);
+}
+
+.cartDetal>
+.front>
+.aside>
+.thru {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.front > .aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 7.5px;
+}
+
+.cartDetal > .back {
+    background: url("../upDown/cardBack.png");
+    background-size: 165% 260%;
+    background-position: 50% 82.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-family: cinzel;
+    opacity: 1;
+    transform: translate(-50%, -50%) translateZ(.5px) rotate(0deg);
+}
+
+.cartDetal > .back > p {
+    transform: translateY(-25%);
+}
+
+.nmSnm {
+    width: 350px;
+    overflow: hidden !important;
+}
+
+form > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+form > div > article {
+    position: relative;
+}
+
+form > div > article > input {
+    padding: 8px 100px;
+    padding-right: 15px;
+    background: #111;
+    color: tan;
+    border: none;
+    border-left: 1px solid tan;
+    border-top: 1px solid tan;
+    font-size: 30px;
+    text-align: right;
+}
+
+form > div > article > .x {
+    position: absolute;
+    right: 0%;
+    transform: translate(250%, -50%);
+    top: 50%;
+    color: tan;
+    font-size: 40px;
+    opacity: 0;
+}
+
+.formButton {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 7%;
+    background: linear-gradient(
+        to right,    
+        black,
+        transparent
+    ) !important;
+    color: tan;
+    font-size: 40px;
+    padding: 8px 45px;
+    border-radius: 15px;
+    cursor: pointer;
+}

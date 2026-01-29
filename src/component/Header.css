@@ -1,0 +1,146 @@
+header {
+    width: 100%;
+    height: 100px;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden !important;
+    position: fixed;
+    top: 0%;
+    z-index: 9999999999 !important;
+    padding: 2px;
+}
+
+.effectHeader {
+    background: linear-gradient(to left,
+            orangered 50%,
+            fuchsia 50%);
+    width: 100%;
+    height: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    filter: blur(30px);
+    animation: rotateHeaderEffect 10s linear infinite;
+}
+
+@keyframes rotateHeaderEffect {
+    to {
+        transform: translate(-50%, -50%) rotateZ(360deg);
+    }
+
+    25% {
+        opacity: 0;
+    }
+
+    50% {
+        height: 200%;
+    }
+}
+
+.header {
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1000px;
+}
+
+h1 {
+    font-size: 50px;
+    background: linear-gradient(to left,
+            #ba3201,
+            black,
+            #b400b4);
+    background-clip: text;
+    color: transparent;
+    font-weight: 100;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    animation: effectH1 10s linear infinite;
+    filter: drop-shadow(0 0 1.5px tan) drop-shadow(0 0 1.5px tan);
+}
+
+@keyframes effectH1 {
+    to {
+        background-position-x: -150vh;
+    }
+}
+
+header > .header > section {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: wheat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    font-size: 23px;
+    letter-spacing: 1.5px;
+}
+
+header > .header > section > h4 {
+    font-weight: 100;
+    font-style: italic;
+    filter: drop-shadow(0 0 3px tan);
+    font-family: some;
+}
+
+.header>.buttons {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.header>.buttons>button {
+    padding: 6px 10px;
+    border-radius: 3px;
+    background: linear-gradient(to top,
+            #ba3201,
+            #b400b4);
+    position: relative;
+    color: white;
+    font-size: 22px;
+}
+
+.header>.buttons>button:hover  {
+    background: linear-gradient(to top,
+            #741f00,
+            #8f008f);
+}
+
+.header>.buttons>button>svg:hover  {
+    filter: drop-shadow(0 0 7px white);
+}
+
+.header>.buttons>button:nth-of-type(1)>p {
+    background: linear-gradient(to top,
+            #ba3201,
+            #b400b4);
+    padding: 7px 5px;
+    font-size: 15px;
+    color: white;
+    border-radius: 5px;
+    position: absolute;
+    transform: translate(-100%, -100%);
+}
+
+.header>.buttons>button:nth-last-of-type(1)>input {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
